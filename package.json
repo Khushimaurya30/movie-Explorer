@@ -1,0 +1,21 @@
+{
+  "name": "session3",
+  "version": "1.0.0",
+  "description": "This is the Movie searching project using API",
+  "repository": {
+    "type": "git",
+    "url": "KhushiMaurya30"
+  },
+  "license": "MIT",
+  "author": "Khushi Maurya",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
